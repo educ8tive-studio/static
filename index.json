@@ -6,56 +6,45 @@
     "status": "online",
     "files": [
       {
-        "name": "logobig.jpg",
-        "location": "/img/logobig.jpg"
-
+        "name": "banner.png",
+        "location": "/img/banner.png"
       },
       {
-        "name": "logosmall.jpg",
-        "location": "/img/logosmall.jpg"
-
+        "name": "copyright2026black.png",
+        "location": "/img/copyright2026black.png"
       },
       {
-        "name": "logomedium.jpg",
-        "location": "/img/logomedium.jpg"
-
+        "name": "copyright2026blue.png",
+        "location": "/img/copyright2026blue.png"
       },
       {
-        "name": "banner.jpg",
-        "location": "/img/banner.jpg"
-
-      },
-      {
-        "name": "logonotext.jpg",
-        "location": "/img/logonotext.jpg"
-
-      },
-      {
-        "name": "logotext.jpg",
-        "location": "/img/logotext.jpg"
-
+        "name": "iconfavicon.jpg",
+        "location": "/img/iconfavicon.jpg"
       },
       {
         "name": "logofavicon.jpg",
         "location": "/img/logofavicon.jpg"
-
       },
       {
-        "name": "copywright2026black.jpg",
-        "location": "/img/copywright2026black.jpg"
-
+        "name": "logolarge.png",
+        "location": "/img/logolarge.png"
       },
       {
-        "name": "copywright2026blue.jpg",
-        "location": "/img/copywright2026blue.jpg"
-
+        "name": "logomedium.png",
+        "location": "/img/logomedium.png"
       },
       {
-        "name": "index.json",
-        "location": "/img/",
-        "trueLocation": "/img/index.json"
+        "name": "logonotext.png",
+        "location": "/img/logonotext.png"
+      },
+      {
+        "name": "logosmall.png",
+        "location": "/img/logosmall.png"
+      },
+      {
+        "name": "logotext.png",
+        "location": "/img/logotext.png"
       }
     ]
   }
 }
-
